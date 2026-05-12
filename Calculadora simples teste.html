@@ -1,0 +1,119 @@
+<html>
+  <head>
+    <title>Ultra pro MAX Caculator</title>
+  </head>
+    <body>
+<input id="num1" type="number" placeholder="Número 1">
+  <input id="num2" type="number" placeholder="Número 2">
+  <button onclick="somar()">Somar</button>
+  <button onclick="subtração()">Subtração</button>
+  <button onclick="divisão()">Divisão</button>
+  <button onclick="multiplicação()">Multiplicação</button>
+  <button onclick="testeSoma()">Teste_soma</button>
+  <button onclick="testeDivisão()">Teste_divisão</button>
+  <button onclick="testeSubtração()">Teste_Subtração</button>
+    <button onclick="testeMustiplicação()">Teste_Mustiplicando</button>
+  <div id="resultado"></div>
+    <script>
+    function somar() {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      
+      if (isNaN(n1) || isNaN(n2)) {
+        document.getElementById("resultado").innerHTML = 
+          "Por favor, digite números válidos.";
+      } else {
+        document.getElementById("resultado").innerHTML = 
+          "Resultado: " + (n1 + n2);
+      }
+    }
+    function subtração() {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      
+      if (isNaN(n1) || isNaN(n2)) {
+        document.getElementById("resultado").innerHTML = 
+          "Por favor, digite números válidos.";
+          
+      } else {
+        document.getElementById("resultado").innerHTML = 
+          "Resultado: " + (n1 - n2);
+      }
+    }
+    function divisão() {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      
+      if (isNaN(n1) || isNaN(n2)) {
+        document.getElementById("resultado").innerHTML = 
+          "Por favor, digite números válidos.";
+          
+      } else {
+        document.getElementById("resultado").innerHTML = 
+          "Resultado: " + (n1 / n2);
+      }
+    }
+    function multiplicação() {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      
+      if (isNaN(n1) || isNaN(n2)) {
+        document.getElementById("resultado").innerHTML = 
+          "Por favor, digite números válidos.";
+          
+      } else {
+        document.getElementById("resultado").innerHTML = 
+          "Resultado: " + (n1 * n2);
+      }
+    }
+    function testeSoma() {
+      document.getElementById("num1").value = 13;
+         document.getElementById("num2").value = 22;
+         somar();
+         const resultadoQueEuQuero = "Resultado: 35";
+const ResultadoHoje = document.getElementById("resultado").innerHTML
+if (ResultadoHoje == resultadoQueEuQuero) {
+  document.getElementById("resultado").innerHTML += "<br> Correto";
+} else {
+  document.getElementById("resultado").innerHTML += "<br> Errado";
+}
+    }
+    function testeDivisão() {
+      document.getElementById("num1").value = 31;
+         document.getElementById("num2").value = 22;
+         divisão();
+         const resultadoQueEuQuero = "Resultado: 1.4090909090909092";
+const ResultadoHoje = document.getElementById("resultado").innerHTML
+if (ResultadoHoje == resultadoQueEuQuero) {
+  document.getElementById("resultado").innerHTML += "<br> Correto";
+} else {
+  document.getElementById("resultado").innerHTML += "<br> Errado";
+}
+    }
+    function testeSubtração() {
+      document.getElementById("num1").value = 22;
+         document.getElementById("num2").value = 13;
+         subtração();
+         const resultadoQueEuQuero = "Resultado: 9";
+const ResultadoHoje = document.getElementById("resultado").innerHTML
+if (ResultadoHoje == resultadoQueEuQuero) {
+  document.getElementById("resultado").innerHTML += "<br> Correto";
+} else {
+  document.getElementById("resultado").innerHTML += "<br> Errado";
+}
+    }
+    function testeMustiplicação() {
+      document.getElementById("num1").value = 10;
+         document.getElementById("num2").value = 6.7;
+         multiplicação();
+         const resultadoQueEuQuero = "Resultado: 67";
+const ResultadoHoje = document.getElementById("resultado").innerHTML
+if (ResultadoHoje == resultadoQueEuQuero) {
+  document.getElementById("resultado").innerHTML += "<br> Correto";
+} else {
+  document.getElementById("resultado").innerHTML += "<br> Errado";
+}
+    }
+  </script>
+  </head>
+</html>

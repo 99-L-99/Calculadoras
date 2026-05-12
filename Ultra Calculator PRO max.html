@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ultra Calculator PRO max</title>
+</head>
+<body>
+  <input id="num1" type="number" placeholder="Número 1">
+  <input id="num2" type="number" placeholder="Número 2">
+
+  <button onclick="calcular1('+')">Somar</button>
+  <button onclick="calcular2('-')">Subtração</button>
+  <button onclick="calcular3('/')">Divisão</button>
+  <button onclick="calcular('*')">Multiplicação</button>
+  <button onclick="teste()">TestarSoma</button>
+  <div id="resultado"></div>
+  <div id="Teste"></div>
+
+  <script>
+    function calcular(operador) {
+      const n1 = parseFloat(document.getElementById("num1").value);
+      const n2 = parseFloat(document.getElementById("num2").value);
+      const resultadoEl = document.getElementById("resultado");
+
+      if (isNaN(n1) || isNaN(n2)) {
+        resultadoEl.textContent = "Por favor, digite números válidos.";
+        return;
+      }
+
+      let resultado;
+      switch (operador) {
+        case '+': resultado = n1 + n2; break;
+        case '-': resultado = n1 - n2; break;
+        case '/': resultado = n1 / n2; break;
+        case '*': resultado = n1 * n2; break;
+      }
+
+      resultadoEl.textContent = `Resultado: ${resultado}`;
+    }
+function teste() {
+document.getElementById("num1").value = 10
+document.getElementById("num1").value = 20
+
+calcular1()
+
+const resultadoEsperado = 30;
+const resultadoAtual = 10 + 20
+}
+
+
+
+  </script>
+</body>
+</html>
